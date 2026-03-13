@@ -1,0 +1,9 @@
+{
+  "name": "Superfluid Agent",
+  "description": "Agent for Superfluid ecosystem on Base",
+  "skills": [
+    "agent_orchestration/negotiation_resolution",
+    "agent_orchestration/multi_agent_planning",
+    "analytical_skills/coding_skills/code_optimization"
+  ]
+}
